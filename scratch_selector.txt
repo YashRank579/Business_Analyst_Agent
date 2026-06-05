@@ -1,0 +1,7 @@
+# Example Buttons Selector Inspection Info
+
+1. Target Selector:
+   div[data-testid="stHorizontalBlock"]:has(div[data-testid="column"]:nth-child(5)) button
+
+2. Reset Selector for Paragraph Tags inside the buttons:
+   div[data-testid="stHorizontalBlock"]:has(div[data-testid="column"]:nth-child(5)) button p
